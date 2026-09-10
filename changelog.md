@@ -1,10 +1,11 @@
 # nascentidea.com Changelog
 
-Last archived: 2026-07-17
+Last archived: 2026-09-10
 
 ## No WIP. Simplification shipped and pushed (`0507ad8`); one Posty card carries the only follow-on.
 
 ---
+
 
 ## [4:27 PM] PT Thu Sep 10th 2026
 
@@ -39,6 +40,7 @@ Section word counts at close: hero 76, how it works 171, podcast 4, newsletter 1
 
 ---
 
+
 ## [3:45 PM] PT Thu Sep 10th 2026
 
 ### Simplification shipped and pushed — superseded by the 4:27pm wrap
@@ -67,9 +69,11 @@ Backups: git tag `pre-simplify-ThuSep10th2026` and `archive/pre_simplify_ThuSep1
 
 Session scratch now stale, safe to ignore: `open_items_ThuSep10th2026at256pm.md`, `...at315pm.md`, `...at318pm.md`. Mike moved off the markdown surface partway through and edited `index.html` directly.
 
+
 ## No other WIP.
 
 ---
+
 
 ## [~3:00 PM] PT Thu Sep 10th 2026
 
@@ -92,6 +96,7 @@ Backups before any of this: git tag `pre-simplify-ThuSep10th2026` and `archive/p
 
 ---
 
+
 ## [~1:47 PM] PT Thu Sep 10th 2026
 
 ### Analytics installed — closes the Jul 17th TODO
@@ -111,22 +116,5 @@ The button read "Book a Free 20-min Call" and linked to `cal.com/nascent/founder
 ### Pareto Group captured as a benchmark
 
 `pareto_group_website_copy_ThuSep10th2026at216pm.md` (full verbatim site copy, five pages, under 500 words, no pricing anywhere) and `benchmark_pareto_group_ThuSep10th2026at213pm.md` (why it matters). Found by transcribing a six-month-old voice memo — see `Meetings/Ben_Jacobs/`.
-
----
-
-
-## [~2:30 PM] PT Thu Jul 16th 2026
-
-### Namecheap domain portfolio scoped — decision: null project
-
-**Context:** Mike owns ~22 Namecheap domains (bmccontrarian.com, chiefpivotofficer.com, contrarianfounder.com, dollarsofpain.com, ernyvalue.com, quantifypain.com, etc.), bought ~a year ago (~$170), auto-renewed a couple weeks ago. Auto-renew now OFF — they lapse over the next year. Source: `~/Downloads/Domain List_july 16th 2026.pdf`.
-
-**Decision: do nothing.** Scoped and closed as a null project:
-
-- Redirecting all 21 unused domains to nascentidea.com rejected — near-zero traffic × domains dying within a year = zero ROI, not worth even 20 min.
-- One-page GitHub Pages microsites / Google Doc rejected — zero-authority exact-match domains don't rank (Google devalued EMDs ~2012; thin microsite networks = doorway-page spam risk). Invisible to AEO too (LLMs retrieve from linked, crawled content).
-- If SEO/AEO on coined terms (ERNY, QPG, disideation) is ever wanted, the play is content on nascentidea.com or Substack (where authority exists), not domains. Out of scope here.
-- Domains lapse naturally on their expiration dates; $170 written off.
-- Mike confirmed nascentstartups.com email + auto-renew settings are under control (not CC's concern).
 
 ---
