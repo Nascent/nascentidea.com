@@ -2,7 +2,46 @@
 
 Last archived: 2026-07-17
 
-## No WIP. Simplification shipped and pushed (`779258f`).
+## No WIP. Simplification shipped and pushed (`0507ad8`); one Posty card carries the only follow-on.
+
+---
+
+## [4:27 PM] PT Thu Sep 10th 2026
+
+### WIP: none — Sept 2026 simplification is done and live
+
+**Challenge:** finish the site simplification started in session `nascentidea-com-98`, close the two `OPEN ITEM` rulings left in `index.html`, and get everything pushed. The page was 3,797 words and predated both the podcast and the newsletter.
+
+**Current state:** **done and pushed.** `main` and `origin/main` in sync at `0507ad8`. Final page is **807 words**. Mike ruled on both open items (keep the People in Pain™ paragraph, keep the 2025 workshop credential), then rewrote the How it Works opening himself and kept cutting — the PMF diagram, its h3, all three PMF-rebuttal paragraphs, the duplicated About Mike paragraph, several FAQ bullets and the About h3. CC cut what Mike approved, added five verified episode links, and caught two things at the pre-push check.
+
+Section word counts at close: hero 76, how it works 171, podcast 4, newsletter 12, FAQ 114, about 250, testimonials 115, CTA 36.
+
+**Two catches worth remembering:**
+1. **Both head descriptions were stale.** `meta description` still said "Book a call with Mike Vladimer" — the phrase removed everywhere else — and `og:description` still carried "decide quickly whether reaching product-market fit is possible or doubtful," the exact framing the airplane episode is meant to retire. Invisible on the page, but it is what Google and LinkedIn show. Rewritten from Mike's new positioning sentence. **Lesson: head metadata is copy too, and a copy pass that skips `<head>` publishes the old positioning.**
+2. **`youtube.com/@NascentStartups` was a hard 404** and was live on the pushed site. Correct handle is `@Nascentidea`. Fixed in both places (podcast button, footer).
+
+**Correction to the 3:00pm entry below:** CC recorded the Cal.com "Founder intake - Zoom" event as blocking because it is marked Hidden. It is not. `cal.com/nascent/founder` returns 200; Hidden only suppresses an event from the profile listing, and the direct link still books. Both Learn more buttons use the direct link. Hidden still affects FAQ 3.1, which points investors at `cal.com/nascent` (the profile page) — unverified in a browser, and a 200 proves the URL resolves, not that slots render.
+
+**Five episode links added, all verified 200:**
+- "most common reason that a startup fails is due to lack of customers" → Ep024 `024-no-dont-jump-and-assemble-a-plane`
+- "anyone who's ever been a customer... started as a person in pain" → Ep031 `031-yes-every-product-is-a-pain-relief`
+- "search for People in Pain™" → Ep022 `022-yes-search-for-people-in-pain`
+- "navigate decisions with minimal data" (About Mike) → Ep023 `023-no-dont-mimic-successful-founders`
+- "quantify customer discovery interviews in dollars" (intro, pre-existing) → `0323-yes-you-can-convert-customer`
+
+**PMF is no longer load-bearing.** With the How it Works rebuttal gone, the acronym survives only in two FAQ bullets, the first of which spells it out.
+
+**Process note:** Mike abandoned the markdown collaboration surface partway through — *"this is just overwhelming"* — and edited `index.html` directly for the rest of the session. CC switched to `<!-- CC: -->` comments in the HTML and terminal replies. That worked much better for a single-file deliverable Mike can see rendered. The `/iterate` round produced `open_items_*.md` at 2:56pm, 3:15pm and 3:18pm; all three are stale.
+
+**Next steps:** nothing open on the site. Two deferred items stay deferred — the airplane-takeoff framing (waits on Ep034/035 and the ERNY episode) and where the repeatability claim goes. **Posty #404** carries the one new idea: showing real podcast and newsletter content instead of embeds. It is icebox with the research already done — feed URLs, the CORS finding, and the one open question (manual refresh vs. GitHub Action cron). Also worth one browser check sometime: whether `cal.com/nascent` shows anything bookable to an investor while the founder event is Hidden.
+
+**Key files:** `index.html`, `changelog.md`, Posty #404. The `HANDOFF_site_simplification_*.md` and `site_simplification_scope_*.md` files are now history, not instructions.
+
+---
+
+## [3:45 PM] PT Thu Sep 10th 2026
+
+### Simplification shipped and pushed — superseded by the 4:27pm wrap
 
 Sept 10th 2026, 3:45pm PT. Session `nascentidea-com-98` finished the Sept 2026 simplification and **pushed 10 commits** (`5722277..779258f`). `main` and `origin/main` are in sync. Both analytics tags now have a live page to report on for the first time.
 
