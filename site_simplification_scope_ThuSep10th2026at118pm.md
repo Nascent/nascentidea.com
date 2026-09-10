@@ -6,17 +6,42 @@ Backup is in place either way: git tag `pre-simplify-ThuSep10th2026`, plus `arch
 
 ---
 
+# mike's notes
+
+That's why I created Nascent 🪺: the first repeatable methodology
+I'm now pitching nascent as the first way to quantify customer discovery interviews in dollars -- and we can link to https://www.nascentstartups.com/p/032-yes-we-can-value-startup-ideas and https://www.nascentstartups.com/p/033-yes-talking-about-customers-harms 
+
+i'm happy to cite nascent's repeatability, that'd need to link to https://www.nascentstartups.com/p/030-yes-founders-trick-themselves 
+overall, pls look at https://www.nascentstartups.com/archive?sort=new in case there are more publications worth linking to 
+
+nascentidea.com says "discovery interviews" 
+let's simplify "customer discovery interviews" 
+
+"Nascent proposes a new goal for founders at Pre-PMF:"
+this section needs to be a podcast sooner than later -- i don't think it stands well on it's own as a webpage. right now i'm working on ep034 and 035 (quantified pain graph + interview greenlight idea lab). soon i'll have a podcast on ERNY value. after that, i'd be happy to circle back to this new goal and call it smth like "new goal = navigate nascent uncertainty" 
+
+I want to transition from static to dynamic
+"Decide quickly whether PMF is possible or doubtful." => implies one-time decision
+I think the better way to think about this is dynamically. as in, can the airplane take off. 
+first design = 2mph. next design = 3mph, and then 4mph = too slow to increase meaningfully = never gonna fly. 
+vs
+first design = 2mph. next design = 5mph, and then 12mph = increasing meaningfully = maybe gonna fly. 
+
+
+
 ## DECISION 1 of 4 — Does the Pre-PMF split diagram stay?
 
 The tree diagram: All Startups → Post-PMF / Pre-PMF, with Pre-PMF splitting into "(2a) PMF is possible" and "(2b) PMF is doubtful," and the goal line "Decide quickly whether PMF is possible or doubtful."
 
 **Case for keeping:** it is the one picture of the argument. Greenlight has no equivalent — their differentiation is a six-tile grid of claims. This diagram is the shape of the Nascent claim, not a claim about Nascent.
 
+my point in Sharing green light is just to show what they're doing and how simple it is, and not overly prescriptive. 
+
 **Case for cutting:** it needs the conventional-PMF diagram (already agreed cut) to land as a *contrast*. Standing alone it reads as a taxonomy a first-time visitor has to study. It also carries the page's heaviest CSS — five nested diagram classes.
 
 **Third option:** keep the split, drop the tree. One line: "Your job at Pre-PMF isn't to reach PMF. It's to decide quickly whether PMF is possible or doubtful." That is the whole diagram in a sentence.
 
-
+meh. cut it. 
 
 <br>
 
@@ -25,10 +50,16 @@ The tree diagram: All Startups → Post-PMF / Pre-PMF, with Pre-PMF splitting in
 Listed separately because they do different jobs. Mike flagged the group as uncertain.
 
 - **Deliverables flow** (Discovery interviews → Nascent methodology → Quantified Pain Graph / ERNY / Report). The only place the three deliverables appear as a set outside the FAQ. Cheap: three boxes and two arrows.
-- **30-day timeline** (Week 1 / Weeks 2–3 / Week 4). Answers "what am I signing up for." With pricing gone this is the only remaining concreteness about the engagement — which cuts both ways: it may be the last thing holding the page down, or the thing that stops it floating away.
-- **Moneyback guarantee.** Was a bullet inside the Pricing section. Cutting Pricing orphans it. It is a risk-reversal line, and risk reversal without a stated price is odd — it answers a question the page no longer raises.
-- **Testimonials** (Doug Ambort, Ellen Classen). Two quotes, both about deciding to stop. Greenlight has no testimonials on the homepage; they run an Insights feed instead — which is what Podcast + Newsletter now do here.
+definnitely cut. 
 
+- **30-day timeline** (Week 1 / Weeks 2–3 / Week 4). Answers "what am I signing up for." With pricing gone this is the only remaining concreteness about the engagement — which cuts both ways: it may be the last thing holding the page down, or the thing that stops it floating away.
+definnitely cut. 
+
+- **Moneyback guarantee.** Was a bullet inside the Pricing section. Cutting Pricing orphans it. It is a risk-reversal line, and risk reversal without a stated price is odd — it answers a question the page no longer raises.
+definnitely cut. 
+
+- **Testimonials** (Doug Ambort, Ellen Classen). Two quotes, both about deciding to stop. Greenlight has no testimonials on the homepage; they run an Insights feed instead — which is what Podcast + Newsletter now do here.
+ok to keep for now. 
 
 
 <br>
@@ -43,6 +74,11 @@ The principle behind the cut — with Pricing gone and Podcast/Newsletter moved 
 |---|---|---|---|
 | 1.1 | When should you work with Mike? | **Keep** | Qualifies. The single most useful item on the page. |
 | 1.2 | When should you NOT work with Mike? | **Keep** | Disqualifies. Contrarian and memorable; earns trust. |
+
+
+CUT EVERYTHING BELOW
+
+
 | 1.3 | New ideas only, or refine my current idea? | Cut | Answer is "both, same process" — already implied by 1.1. |
 | 2.1 | Is Nascent the only methodology for this? | Cut | The Paul Graham "I don't know!" story is the best thing in here, but it is a 300-word essay defending novelty. Podcast territory. |
 | 2.2 | Different from Lean Startup / customer discovery? | **Keep, trimmed** | The core objection. Trim from four gaps to three; drop the Eric Ries block quote and the Steve Blank history. |
@@ -89,22 +125,44 @@ Update 1:19pm — Cloudflare Web Analytics is now installed, so funnel step #1 (
 
 
 
-<br>
+ss
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RRVDK0C4VB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-RRVDK0C4VB');
+</script>
+
+
+Stream details
+Stream Name
+NascentIdea_GA4_Stream
+Stream URL
+https://nascentidea.com
+Stream ID
+15756189999
+Measurement Id
+G-RRVDK0C4VB
+
+
+
+
 
 ---
 
 ## Cloudflare migration — answering "no immediate benefit, right?"
 
-Correct, close to zero. Specifically:
-
-- **Web Analytics does not require the DNS move.** It is a one-line beacon script that works on any site, GitHub Pages included. So the page-view half of the funnel is available today without touching Namecheap.
-- **CDN and SSL are already free from GitHub Pages.** The usual reasons to put Cloudflare in front of a site are already covered.
-- **What the DNS move would add:** server-side traffic analytics that ad blockers cannot block, plus WAF and caching controls. Real, but not worth a migration for a site with no measured traffic.
-- **Timing.** Namecheap has nascentidea.com through Jan 28th 2027. Cloudflare currently holds only pivotstory.org. Folding nascentidea.com in whenever pivotstory work brings Mike back to that dashboard is the cheap moment.
+Correct, close to zero. 
 
 Agreed: wait a few months.
 
 Adding the commented-out Cloudflare beacon now, per Mike — it costs one HTML comment and means the only future step is pasting a token.
+
+pls confirm cloudflare beacon is installed.
 
 ---
 
