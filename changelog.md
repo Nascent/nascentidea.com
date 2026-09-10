@@ -2,17 +2,46 @@
 
 Last archived: 2026-07-17
 
-## TODO: Add analytics to nascentidea.com — Cloudflare Web Analytics (free) for page views (#1) + GA4 (free) for CTA-click tracking (#2)
+## WIP: Simplification built and committed (`b8cf69c`); two items await Mike's ruling; nothing pushed
 
-Funnel Mike wants to measure: page views → CTA button clicks → booked meetings (#3 already visible in Cal.com). Currently ZERO analytics on the site (`index.html` has no tracking code — only script is a mobile-nav toggle). No retroactive data recoverable since May 20th launch.
+Sept 10th 2026, 3:00pm PT. The build is **done**. Session `nascentidea-com-98` cut `index.html` from 3,797 words to ~1,200, working from `HANDOFF_site_simplification_ThuSep10th2026at245pm.md`. Four commits now sit ahead of origin (`609636b`, `1e0adf3`, `dae3186`, `b8cf69c`) — **Mike pushes everything together when he is ready.** Neither analytics tag reports data until that push.
 
-- **#1 page views** — Cloudflare Web Analytics (free). Natural to fold into the Cloudflare migration (pivotstory.org Cloudflare setup already queued). DNS currently at Namecheap; either move DNS to Cloudflare (also gets server-side traffic + CDN/SSL) or use JS-beacon mode without moving DNS.
-- **#2 CTA clicks** — GA4 (free). CTA = `https://cal.com/nascent/founder?ref=nascentidea.com` (external link), so GA4 Enhanced Measurement auto-tracks it as an outbound click. Add a cookie/consent notice with GA4.
-- Cal.com does NOT give #2 — its Insights track bookings only, not booking-page visits by referrer. Confirmed Jul 17th.
-- Mike chose Cloudflare + GA4 (both free) over Plausible ($9/mo). Deferred to a future session — "don't wanna deal w this now."
+**Landed:** all cuts per spec (Pre-PMF diagram, Inputs/Deliverables flow, engagement, timeline, process flowchart, every pricing figure, 15 of 18 FAQ items). Podcast and Newsletter moved directly below How it Works. CTA is now **Learn more** everywhere including nav; every "Free" and "20-min" gone, meta tags included. New fit-call framing line in `#schedule`, benchmarked against paretogroup.io/how — the Cal.com event behind the link has always been 60 minutes. One new CSS rule, `.schedule-framing` in `style.css`.
+
+**Two items open for Mike**, both flagged as `OPEN ITEM` HTML comments at the spot they sit in `index.html`:
+1. The People in Pain™ / quantify-in-dollars paragraph — kept, reworded to drop the leading "Thus". Only sentence on the page that states the method.
+2. The 2025 workshop credential (150 founders, 20 workshops) folded into About Mike from the deleted FAQ 2.5. Now the only proof point of scale left on the page.
+
+**Known gap:** ~1,200 words against the spec's 700-900. About Mike (~330 words, spec said keep verbatim) and the three FAQ items (~180) drive the overage. Getting under 900 means cutting something the handoff said to keep — Mike's call, not taken unilaterally.
+
+Deferred by Mike, both filed in Posty: the airplane-takeoff framing (waits for Ep034/035 + the ERNY episode) and whether the repeatability claim belongs in the intro sentence or in About Mike.
+
+Backups before any of this: git tag `pre-simplify-ThuSep10th2026` and `archive/pre_simplify_ThuSep10th2026/`.
 
 
 ## No other WIP.
+
+---
+
+## [~1:47 PM] PT Thu Sep 10th 2026
+
+### Analytics installed — closes the Jul 17th TODO
+
+Both tags are in `index.html`, committed, not yet pushed. The funnel Mike wanted (page views → CTA clicks → booked meetings) is now instrumented for #1 and #2; #3 was always visible in Cal.com.
+
+- **#1 page views** — Cloudflare Web Analytics, token `8756c084dbc84a7eaa70d69059ab627f`, last line before `</body>`. Mike created the property himself at 1:18pm.
+- **#2 CTA clicks** — GA4 `G-RRVDK0C4VB`, stream `NascentIdea_GA4_Stream`, in `<head>`. Enhanced Measurement auto-tracks the Cal.com link as an outbound click; no custom event code needed. Mike created the property at 1:43pm.
+- **Correction to the Jul 17th note:** Cloudflare Web Analytics does *not* require moving DNS off Namecheap — it is a JS beacon that works on any site. So the Cloudflare migration bought nothing here and was deferred a few months. Cloudflare also has no event model at all, so it cannot see CTA clicks; GA4 is the only one that answers #2.
+- Still open: the cookie/consent notice. GA4 sets cookies, Cloudflare does not. Not a blocker for the push.
+- Caveats worth remembering when reading the numbers: GA4 is heavily ad-blocked, so CTA clicks will be a floor rather than a count, and GA4 suppresses low-traffic rows.
+
+### Live defect found: the CTA under-describes the offer by two thirds
+
+The button read "Book a Free 20-min Call" and linked to `cal.com/nascent/founder` — which in Cal.com is "Founder intake - Zoom," **60 minutes**, and marked **Hidden**. The cut FAQ said the same wrong thing ("The calendar defaults to 20-minute meetings"). The hour-long fit call already existed; the site just described it as twenty minutes. Mike's fix, in progress: button becomes "Learn more," all "free 20-min" language removed, framing benchmarked against Pareto Group's *"We are not sure if we can help you. Our first call is an hour - and within that time, we will both know."*
+
+### Pareto Group captured as a benchmark
+
+`pareto_group_website_copy_ThuSep10th2026at216pm.md` (full verbatim site copy, five pages, under 500 words, no pricing anywhere) and `benchmark_pareto_group_ThuSep10th2026at213pm.md` (why it matters). Found by transcribing a six-month-old voice memo — see `Meetings/Ben_Jacobs/`.
 
 ---
 
