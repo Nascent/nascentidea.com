@@ -2,7 +2,39 @@
 
 Last archived: 2026-07-17
 
-## WIP: Simplification built and committed (`b8cf69c`); two items await Mike's ruling; nothing pushed
+## No WIP. Simplification shipped and pushed (`779258f`).
+
+Sept 10th 2026, 3:45pm PT. Session `nascentidea-com-98` finished the Sept 2026 simplification and **pushed 10 commits** (`5722277..779258f`). `main` and `origin/main` are in sync. Both analytics tags now have a live page to report on for the first time.
+
+**Final page: 878 words**, down from 3,797 — inside the handoff's 700-900 target. By section: hero 76, how it works 171, podcast 4, newsletter 12, FAQ 177, about 258, testimonials 115, CTA 36.
+
+**Both open items closed by Mike, then the section went further.** Mike ruled keep on the People in Pain™ paragraph ("keep this + link to episodes") and keep on the 2025 workshop credential. He then rewrote the opening of How it Works himself, in his own words, and deleted the PMF diagram, its h3 and the "assumes PMF is achievable" paragraph. CC cut the two remaining PMF-rebuttal paragraphs on his go-ahead, so the section is now h2 → three paragraphs → method statement. Mike also deleted the About Mike paragraph that had become a near-verbatim restatement of his new opening.
+
+**Four episode links added, all verified 200:**
+- "most common reason that a startup fails is due to lack of customers" → Ep024 (`024-no-dont-jump-and-assemble-a-plane`)
+- "anyone who's ever been a customer... started as a person in pain" → Ep031 (`031-yes-every-product-is-a-pain-relief`)
+- "search for People in Pain™" → Ep022 (`022-yes-search-for-people-in-pain`)
+- "quantify customer discovery interviews in dollars" (intro, pre-existing) → `0323-yes-you-can-convert-customer`
+
+**Caught at the pre-push check:** both head descriptions were stale. `meta description` still said "Book a call with Mike Vladimer" — the phrase removed everywhere else — and `og:description` still carried "decide quickly whether reaching product-market fit is possible or doubtful," the exact framing the airplane episode is meant to retire. Pushing would have published that to every Google result and link preview. Both rewritten from Mike's new positioning sentence.
+
+**Correction to the 3:00pm entry below:** CC had recorded the Cal.com "Founder intake - Zoom" event as blocking, on the theory that Hidden breaks booking. It does not. `cal.com/nascent/founder` returns 200 and Cal.com's Hidden setting only suppresses an event from the profile listing; the direct link still books, and both Learn more buttons use the direct link. What Hidden does affect is FAQ 3.1, which points investors at `cal.com/nascent` — the profile page, where a hidden event will not be listed. Unverified in a browser; a 200 proves the URL resolves, not that slots render.
+
+**PMF is no longer load-bearing.** With the How it Works rebuttal gone, the acronym survives only in two FAQ bullets, the first of which spells it out.
+
+Still deferred, both in Posty: the airplane-takeoff framing (waits for Ep034/035 + the ERNY episode) and whether the repeatability claim belongs in the intro sentence or in About Mike.
+
+Backups: git tag `pre-simplify-ThuSep10th2026` and `archive/pre_simplify_ThuSep10th2026/`.
+
+Session scratch now stale, safe to ignore: `open_items_ThuSep10th2026at256pm.md`, `...at315pm.md`, `...at318pm.md`. Mike moved off the markdown surface partway through and edited `index.html` directly.
+
+## No other WIP.
+
+---
+
+## [~3:00 PM] PT Thu Sep 10th 2026
+
+### Simplification built, awaiting Mike's ruling — superseded by the 3:45pm push
 
 Sept 10th 2026, 3:00pm PT. The build is **done**. Session `nascentidea-com-98` cut `index.html` from 3,797 words to ~1,200, working from `HANDOFF_site_simplification_ThuSep10th2026at245pm.md`. Four commits now sit ahead of origin (`609636b`, `1e0adf3`, `dae3186`, `b8cf69c`) — **Mike pushes everything together when he is ready.** Neither analytics tag reports data until that push.
 
@@ -18,8 +50,6 @@ Deferred by Mike, both filed in Posty: the airplane-takeoff framing (waits for E
 
 Backups before any of this: git tag `pre-simplify-ThuSep10th2026` and `archive/pre_simplify_ThuSep10th2026/`.
 
-
-## No other WIP.
 
 ---
 
